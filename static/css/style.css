@@ -1,0 +1,342 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:#eef4ff;
+
+    color:#333;
+
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+
+    background:linear-gradient(135deg,#0d6efd,#2563eb);
+
+    padding:15px;
+
+}
+
+.navbar-brand{
+
+    font-size:28px;
+
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+    background:linear-gradient(135deg,#2563eb,#5a94ff);
+
+    color:white;
+
+    text-align:center;
+
+    padding:70px 20px;
+
+    border-radius:0 0 35px 35px;
+
+    margin-bottom:25px;
+
+}
+
+.hero h1{
+
+    font-size:48px;
+
+    font-weight:bold;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    opacity:.9;
+
+}
+
+/* ===========================
+   INFO BOX
+=========================== */
+
+.info-box{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+    margin-bottom:20px;
+
+}
+
+.info-box h6{
+
+    color:#777;
+
+}
+
+.info-box h3{
+
+    margin-top:10px;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.dashboard-card{
+
+    border:none;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    animation:fadeUp .8s;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.dashboard-card .card-body{
+
+    padding:35px;
+
+}
+
+.dashboard-card h1{
+
+    font-size:48px;
+
+    font-weight:bold;
+
+}
+
+.dashboard-card h2{
+
+    font-weight:bold;
+
+}
+
+.dashboard-card h4{
+
+    margin-top:15px;
+
+    font-weight:600;
+
+}
+
+/* ===========================
+   HEADER CARD
+=========================== */
+
+.card-header{
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:20px 20px 0 0!important;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   ICON
+=========================== */
+
+.bi{
+
+    font-size:55px;
+
+    animation:pulse 2s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.15);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+.table{
+
+    margin-bottom:0;
+
+}
+
+.table th{
+
+    background:#2563eb;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.table td{
+
+    text-align:center;
+
+    vertical-align:middle;
+
+}
+
+/* ===========================
+   CHART
+=========================== */
+
+canvas{
+
+    width:100%!important;
+
+    height:420px!important;
+
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    margin-top:60px;
+
+    padding:30px;
+
+    text-align:center;
+
+    color:white;
+
+    background:#2563eb;
+
+}
+
+footer h5{
+
+    margin-bottom:10px;
+
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.hero h1{
+
+    font-size:34px;
+
+}
+
+.hero p{
+
+    font-size:16px;
+
+}
+
+.dashboard-card h1{
+
+    font-size:36px;
+
+}
+
+.navbar-brand{
+
+    font-size:22px;
+
+}
+
+canvas{
+
+    height:280px!important;
+
+}
+
+}

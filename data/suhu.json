@@ -1,0 +1,27 @@
+[
+    {
+        "time": "08:00",
+        "suhu": 27,
+        "kelembapan": 68
+    },
+    {
+        "time": "09:00",
+        "suhu": 28,
+        "kelembapan": 70
+    },
+    {
+        "time": "10:00",
+        "suhu": 29,
+        "kelembapan": 72
+    },
+    {
+        "time": "11:00",
+        "suhu": 31,
+        "kelembapan": 73
+    },
+    {
+        "time": "12:00",
+        "suhu": 33,
+        "kelembapan": 75
+    }
+]
